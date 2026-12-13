@@ -2,6 +2,8 @@
 
 import React from 'react';
 import Image from 'next/image';
+import heroDesktopListaB from '../src/assets/images/hero_desktop_lista_b_1797165260167.jpg';
+import heroMobileListaB from '../src/assets/images/hero_mobile_lista_b_1797165256256.jpg';
 
 export default function GeometricAccents() {
   return (
@@ -12,7 +14,7 @@ export default function GeometricAccents() {
         className="hidden lg:block pointer-events-none select-none absolute inset-0 overflow-hidden z-10"
       >
         <Image
-          src="/assets/aistudio/Estudantes_Sorrindo_em_Banner_Moderno_94759dff.webp"
+          src={heroDesktopListaB}
           alt=""
           fill
           priority
@@ -28,10 +30,8 @@ export default function GeometricAccents() {
         className="lg:hidden pointer-events-none select-none absolute inset-0 overflow-hidden z-10"
       >
         <Image
-          src="/assets/aistudio/hero_mobile_3x4_integral__1__fc2f3e07.jpg"
+          src={heroMobileListaB}
           alt=""
-          width={1200}
-          height={1600}
           priority
           sizes="100vw"
           referrerPolicy="no-referrer"

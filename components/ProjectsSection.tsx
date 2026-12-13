@@ -13,8 +13,9 @@ interface ProjectsSectionProps {
 const PROJECTS = [
   {
     num: '01.',
-    name: 'UGS Conexão',
-    logo: '/assets/aistudio/Log_tipo_UGS_Conex_o_com_Cora__o____1239960a.png',
+    name: 'UGS Cuidar',
+    logo: '/assets/aistudio/Logotipo_UGS_Cuidar_Minimalista__1__b7051b82.png',
+    logoClass: 'object-contain scale-[1.45]',
     subtitle: 'Acolhimento, inclusão e apoio responsável',
     description:
       'Um ponto presencial de escuta, orientação e encaminhamento estudantil com horários e local definidos. Funciona num modelo misto — voluntários preparados para o acolhimento inicial e profissionais habilitados para apoio especializado quando necessário — em articulação com a Universidade, garantindo confidencialidade, respeito e procedimentos claros.',
@@ -27,8 +28,9 @@ const PROJECTS = [
   },
   {
     num: '02.',
-    name: 'UGS Palavra Viva',
-    logo: '/assets/aistudio/Log_tipo_Palavraviva_com__rvore_e_Livro_41d1cd19.png',
+    name: 'UGS Sintonia',
+    logo: '/assets/aistudio/Logo_minimalista_UGS_Sintonia__1__f0714299.png',
+    logoClass: 'object-contain scale-[1.45]',
     subtitle: 'Cultura, expressão e criatividade no campus',
     description:
       'Um espaço regular para poesia, leituras abertas, música, conversa sobre livros e partilha criativa nas instalações da Universidade Gregório Semedo. Com encontros presenciais quinzenais para 20 a 30 participantes, valoriza os talentos da comunidade académica e fortalece o sentido de pertença para além das salas de aula.',
@@ -41,8 +43,9 @@ const PROJECTS = [
   },
   {
     num: '03.',
-    name: 'UGS Descomplica Académico',
-    logo: '/assets/aistudio/Logo_acad_mico_UGS_Descomplica_b3decb8b.png',
+    name: 'UGS Educar',
+    logo: '/assets/aistudio/Logo_UGS_Educar_Minimalista__1__0e2f2778.png',
+    logoClass: 'object-contain scale-[1.45]',
     subtitle: 'Aprender melhor. Avançar com confiança.',
     description:
       'Iniciativa de entreajuda estudantil focada no sucesso académico através de aulas de reforço, preparação para avaliações e mini-formações acessíveis conduzidas por estudantes veteranos voluntários. Complementa o trabalho dos docentes em disciplinas prioritárias com um modelo de voluntariado e contribuições simbólicas.',
@@ -57,6 +60,7 @@ const PROJECTS = [
     num: '04.',
     name: 'UGS Uni Shark',
     logo: '/assets/aistudio/Remove_the_circle_2K_20261020222246_fb841de1.jpg',
+    logoClass: 'object-contain',
     subtitle: 'Empreendedorismo, inovação e oportunidades',
     description:
       'Programa dedicado a transformar ideias de estudantes da Gregório Semedo em oportunidades reais de negócio, aproximando startups universitárias de um painel de quatro Sharks, investidores e empresas parceiras. Os três melhores projectos recebem prémios patrocinados, sendo o primeiro classificado elegível para financiamento efectivo e mentoria.',
@@ -65,6 +69,21 @@ const PROJECTS = [
       'Painel de 4 Sharks',
       'Mentoria e prémios',
       'Acesso a financiamento',
+    ],
+  },
+  {
+    num: '05.',
+    name: 'UGS UniPlay',
+    logo: '/assets/aistudio/Logo_Esportivo_UGS_UniPlay_em_Movimento_b2bac122.png',
+    logoClass: 'object-contain',
+    subtitle: 'A universidade em movimento.',
+    description:
+      'Projecto desportivo da Lista B concebido para dinamizar a vida universitária através do desporto, da actividade física e da recreação. Através de campeonatos, torneios interturmas e iniciativas recreativas, promove a participação, a descoberta de talentos, o espírito de equipa, hábitos saudáveis e a integração da comunidade académica.',
+    motto: 'Mais do que competir, é participar, conviver e pertencer.',
+    highlights: [
+      'Campeonatos e torneios interturmas',
+      'Recreação e hábitos saudáveis',
+      'Integração e espírito de equipa',
     ],
   },
 ];
@@ -104,9 +123,10 @@ export default function ProjectsSection({onNavigate}: ProjectsSectionProps) {
           </h2>
 
           <p className="mt-3.5 text-[15px] sm:text-[16px] font-normal text-[#465775] leading-[1.68] tracking-[-0.01em]">
-            Quatro projectos estruturantes desenhados com objectivos claros,
+            Cinco projectos estruturantes desenhados com objectivos claros,
             implementação gradual e foco directo no bem-estar, na cultura, no
-            sucesso académico e no empreendedorismo dos estudantes da UGS.
+            sucesso académico, no empreendedorismo e no desporto dos estudantes
+            da UGS.
           </p>
         </motion.div>
 
@@ -127,7 +147,7 @@ export default function ProjectsSection({onNavigate}: ProjectsSectionProps) {
             >
               {/* Left Column — Official Project Logo */}
               <div className="md:col-span-5 flex items-center justify-center">
-                <div className="w-full max-w-[300px] aspect-[16/10] md:aspect-[4/3] bg-white border border-[#DFE5EF] rounded-[16px] flex items-center justify-center p-4 sm:p-5">
+                <div className="w-full max-w-[300px] aspect-[16/10] md:aspect-[4/3] bg-white border border-[#DFE5EF] rounded-[16px] overflow-hidden flex items-center justify-center p-4 sm:p-5">
                   <div className="relative w-full h-full">
                     <Image
                       src={project.logo}
@@ -135,7 +155,7 @@ export default function ProjectsSection({onNavigate}: ProjectsSectionProps) {
                       fill
                       sizes="(max-width: 768px) 280px, 300px"
                       referrerPolicy="no-referrer"
-                      className="object-contain"
+                      className={project.logoClass}
                     />
                   </div>
                 </div>

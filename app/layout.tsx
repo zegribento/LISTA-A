@@ -10,18 +10,18 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: 'LISTA A · AEUGS',
+  title: 'LISTA B · AEUGS',
   description:
     'A tua voz merece uma representação presente. Candidatura à Associação de Estudantes da Universidade Gregório Semedo (AEUGS).',
   openGraph: {
-    title: 'LISTA A · AEUGS',
+    title: 'LISTA B · AEUGS',
     description:
       'A tua voz merece uma representação presente. Candidatura à Associação de Estudantes da Universidade Gregório Semedo (AEUGS).',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LISTA A · AEUGS',
+    title: 'LISTA B · AEUGS',
     description:
       'A tua voz merece uma representação presente. Candidatura à Associação de Estudantes da Universidade Gregório Semedo (AEUGS).',
   },

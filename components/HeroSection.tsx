@@ -84,7 +84,7 @@ export default function HeroSection() {
                 className="inline-block w-[44px] sm:w-[64px] lg:w-[calc(79*var(--u))] h-[5px] sm:h-[6px] lg:h-[calc(7*var(--u))] rounded-[10px] lg:rounded-[calc(10*var(--u))] bg-[#EF791B] shrink-0"
               />
               <span className="text-[13.5px] sm:text-[16px] lg:text-[calc(19*var(--u))] font-bold text-[#102B60] leading-none whitespace-nowrap">
-                LISTA A · AEUGS
+                LISTA B · AEUGS
               </span>
             </motion.div>
 
@@ -237,7 +237,7 @@ export default function HeroSection() {
         </main>
       </div>
 
-      {/* Secção Sobre a Lista A */}
+      {/* Secção Sobre a Lista B */}
       <AboutSection onNavigate={handleNavigate} />
 
       {/* Secção Propostas */}

@@ -33,14 +33,16 @@ export default function Footer({onNavigate}: FooterProps) {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           {/* Brand */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left gap-2">
-            <Image
-              src="/assets/lista-a-logo.png"
-              alt="LISTA A"
-              width={180}
-              height={43}
-              referrerPolicy="no-referrer"
-              className="w-[150px] sm:w-[170px] h-auto object-contain"
-            />
+            <div className="relative w-[166px] sm:w-[190px] aspect-[1452/460] overflow-hidden">
+              <Image
+                src="/assets/aistudio/WhatsApp_Image_2026-12-11_at_16.07.07_d0ede056.jpeg"
+                alt="LISTA B — Uma Nova Etapa, O Mesmo Compromisso!"
+                fill
+                sizes="(max-width: 640px) 166px, 190px"
+                referrerPolicy="no-referrer"
+                className="object-cover object-[50%_48%] mix-blend-multiply"
+              />
+            </div>
             <p className="text-[13px] font-medium text-[#465775]">
               Uma Nova Etapa, O Mesmo Compromisso!
             </p>
@@ -67,7 +69,7 @@ export default function Footer({onNavigate}: FooterProps) {
         {/* Bottom Hairline Bar */}
         <div className="pt-6 border-t border-[#DFE5EF] flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-[12.5px] font-medium text-[#465775]">
-            <span className="font-semibold text-[#102B60]">LISTA A · AEUGS</span>
+            <span className="font-semibold text-[#102B60]">LISTA B · AEUGS</span>
             <span aria-hidden="true" className="text-[#EF791B]">
               ·
             </span>

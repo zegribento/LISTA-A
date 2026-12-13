@@ -153,7 +153,7 @@ export default function ProposalsSection({onNavigate}: ProposalsSectionProps) {
           </h2>
 
           <p className="mt-4 text-[15px] sm:text-[16px] font-normal text-[#465775] leading-[1.7] tracking-[-0.01em]">
-            O programa da Lista A está estruturado em quatro áreas de trabalho,
+            O programa da Lista B está estruturado em quatro áreas de trabalho,
             tendo{' '}
             <strong className="font-semibold text-[#102B60]">
               Representar · Servir · Transformar
@@ -291,7 +291,7 @@ export default function ProposalsSection({onNavigate}: ProposalsSectionProps) {
         {/* Bottom Section Action */}
         <div className="mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <p className="text-[14px] font-medium text-[#465775]">
-            Tens uma prioridade para o teu curso ou turno que deve integrar o diagnóstico da Lista A?
+            Tens uma prioridade para o teu curso ou turno que deve integrar o diagnóstico da Lista B?
           </p>
           <button
             type="button"

@@ -77,7 +77,7 @@ export default function InfoDrawer({
             <div className="flex items-center gap-3">
               <span className="inline-block w-[42px] h-[6px] rounded-[10px] bg-[#EF791B]" />
               <span className="text-[15px] font-bold text-[#102B60] tracking-tight">
-                LISTA A · AEUGS
+                LISTA B · AEUGS
               </span>
             </div>
             <button
@@ -98,10 +98,10 @@ export default function InfoDrawer({
                   id="drawer-title"
                   className="text-[28px] sm:text-[32px] font-extrabold text-[#102B60] leading-[1.08] tracking-[-0.03em]"
                 >
-                  A Lista A · AEUGS
+                  A Lista B · AEUGS
                 </h2>
                 <p className="text-[16px] sm:text-[17px] font-medium text-[#465775] leading-[1.6]">
-                  Orientada pela linha de acção Continuar. Melhorar. Inovar. Crescer., a Lista A apresenta uma candidatura comprometida com a continuidade responsável e com respostas concretas na Universidade Gregório Semedo.
+                  Orientada pela linha de acção Continuar. Melhorar. Inovar. Crescer., a Lista B apresenta uma candidatura comprometida com a continuidade responsável e com respostas concretas na Universidade Gregório Semedo.
                 </p>
                 <div className="space-y-4 pt-2">
                   <div className="p-5 bg-[#F5F7FA] border border-[#DFE5EF] rounded-[14px]">
@@ -144,7 +144,7 @@ export default function InfoDrawer({
                   Eixos de Propostas
                 </h2>
                 <p className="text-[16px] sm:text-[17px] font-medium text-[#465775] leading-[1.6]">
-                  O programa da Lista A organiza-se em quatro áreas de trabalho com compromissos específicos, viáveis e verificáveis.
+                  O programa da Lista B organiza-se em quatro áreas de trabalho com compromissos específicos, viáveis e verificáveis.
                 </p>
                 <div className="space-y-4">
                   {[
@@ -200,7 +200,7 @@ export default function InfoDrawer({
                 <div className="space-y-3">
                   {[
                     {
-                      role: 'Djalil Zau · Presidente',
+                      role: 'Jesuíno Paulino · Presidente',
                       dept: 'Coordenação geral, visão estratégica e representação institucional',
                     },
                     {
@@ -241,25 +241,29 @@ export default function InfoDrawer({
                   Projectos Estruturantes
                 </h2>
                 <p className="text-[16px] sm:text-[17px] font-medium text-[#465775] leading-[1.6]">
-                  Quatro iniciativas com implementação gradual e impacto directo no campus da Universidade Gregório Semedo.
+                  Cinco iniciativas com implementação gradual e impacto directo no campus da Universidade Gregório Semedo.
                 </p>
                 <div className="space-y-4">
                   {[
                     {
-                      title: 'UGS Conexão',
+                      title: 'UGS Cuidar',
                       desc: 'Ponto presencial de escuta, acolhimento e encaminhamento estudantil com modelo misto e confidencialidade.',
                     },
                     {
-                      title: 'UGS Palavra Viva',
+                      title: 'UGS Sintonia',
                       desc: 'Encontros quinzenais de poesia, leitura, música e partilha criativa no campus.',
                     },
                     {
-                      title: 'UGS Descomplica Académico',
+                      title: 'UGS Educar',
                       desc: 'Aulas de reforço, preparação para avaliações e entreajuda colaborativa entre estudantes.',
                     },
                     {
                       title: 'UGS Uni Shark',
                       desc: 'Programa de empreendedorismo que aproxima ideias universitárias de um painel de Sharks e financiamento.',
+                    },
+                    {
+                      title: 'UGS UniPlay',
+                      desc: 'Projecto desportivo e recreativo com campeonatos, torneios interturmas e actividades de integração no campus.',
                     },
                   ].map((proj) => (
                     <div
@@ -285,13 +289,13 @@ export default function InfoDrawer({
                   className="text-[28px] sm:text-[32px] font-extrabold text-[#102B60] leading-[1.08] tracking-[-0.03em]"
                 >
                   {activeSection === 'junta-te'
-                    ? 'Junta-te à Lista A'
+                    ? 'Junta-te à Lista B'
                     : 'Contacta a Candidatura'}
                 </h2>
                 <p className="text-[16px] sm:text-[17px] font-medium text-[#465775] leading-[1.6]">
                   {activeSection === 'junta-te'
                     ? 'Faz parte de uma representação presente. Deixa os teus dados para participares nas actividades e núcleos da campanha.'
-                    : 'Tens uma proposta, dúvida ou prioridade para o teu curso? Fala directamente com a equipa da Lista A · AEUGS.'}
+                    : 'Tens uma proposta, dúvida ou prioridade para o teu curso? Fala directamente com a equipa da Lista B · AEUGS.'}
                 </p>
 
                 {submitted ? (
@@ -301,7 +305,7 @@ export default function InfoDrawer({
                       <span>Mensagem registada com sucesso!</span>
                     </div>
                     <p className="text-[15px] text-[#465775] leading-relaxed">
-                      Obrigado pelo teu contributo, {formState.nome}. A equipa da Lista A · AEUGS entrará em contacto brevemente.
+                      Obrigado pelo teu contributo, {formState.nome}. A equipa da Lista B · AEUGS entrará em contacto brevemente.
                     </p>
                   </div>
                 ) : (

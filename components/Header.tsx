@@ -27,21 +27,23 @@ export default function Header({onNavigate}: HeaderProps) {
 
   return (
     <header className="relative z-20 w-full h-[64px] sm:h-[76px] lg:h-[calc(114*var(--u))] px-4 sm:px-8 md:px-12 lg:px-[calc(80*var(--u))] border-b border-[#DFE5EF] bg-transparent flex items-center justify-between">
-      {/* Zone 1: Left section — Original supplied LISTA A Logo (230x55 at left 80 on 1648x928) */}
+      {/* Zone 1: Left section — Official LISTA B Logo */}
       <a
         href="#topo"
-        aria-label="LISTA A · AEUGS — Página inicial"
+        aria-label="LISTA B · AEUGS — Página inicial"
         className="shrink-0 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#102B60]"
       >
-        <Image
-          src="/assets/lista-a-logo.png"
-          alt="LISTA A"
-          width={230}
-          height={55}
-          priority
-          referrerPolicy="no-referrer"
-          className="w-[126px] sm:w-[168px] lg:w-[calc(230*var(--u))] lg:h-[calc(55*var(--u))] object-contain object-left"
-        />
+        <div className="relative w-[138px] sm:w-[178px] lg:w-[calc(236*var(--u))] aspect-[1452/460] overflow-hidden">
+          <Image
+            src="/assets/aistudio/WhatsApp_Image_2026-12-11_at_16.07.07_d0ede056.jpeg"
+            alt="LISTA B — Uma Nova Etapa, O Mesmo Compromisso!"
+            fill
+            priority
+            sizes="(max-width: 640px) 138px, (max-width: 1024px) 178px, 236px"
+            referrerPolicy="no-referrer"
+            className="object-cover object-[50%_48%] mix-blend-multiply"
+          />
+        </div>
       </a>
 
       {/* Zone 2: Center section — Horizontal Navigation (17px font, 48px spacing on 1648x928) */}

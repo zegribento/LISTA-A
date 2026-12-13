@@ -52,15 +52,15 @@ export default function AboutSection({onNavigate}: AboutSectionProps) {
                 className="w-10 h-[3px] rounded-[10px] bg-[#EF791B] mb-5"
               />
 
-              {/* Attached LISTA A Logo cropped cleanly around the graphic bounds */}
-              <div className="relative w-full aspect-[2400/860] overflow-hidden bg-white">
+              {/* Official LISTA B Logo cropped cleanly around the graphic bounds */}
+              <div className="relative w-full aspect-[1452/460] overflow-hidden bg-white">
                 <Image
-                  src="/assets/aistudio/LISTA_A_logo_reconstruction_76b19640_2K_6e2693fc.jpg"
-                  alt="Logótipo oficial da Lista A — Uma Nova Etapa, O Mesmo Compromisso!"
+                  src="/assets/aistudio/WhatsApp_Image_2026-12-11_at_16.07.07_d0ede056.jpeg"
+                  alt="Logótipo oficial da Lista B — Uma Nova Etapa, O Mesmo Compromisso!"
                   fill
                   sizes="(max-width: 1024px) 80vw, 320px"
                   referrerPolicy="no-referrer"
-                  className="object-cover object-[50%_51.5%]"
+                  className="object-cover object-[50%_48%]"
                 />
               </div>
 
@@ -99,7 +99,7 @@ export default function AboutSection({onNavigate}: AboutSectionProps) {
                   className="inline-block w-[42px] sm:w-[52px] h-[5px] rounded-[10px] bg-[#EF791B] shrink-0"
                 />
                 <span className="text-[13px] sm:text-[14px] font-semibold text-[#102B60] leading-none tracking-[0.04em] whitespace-nowrap">
-                  SOBRE A LISTA A
+                  SOBRE A LISTA B
                 </span>
               </div>
 
@@ -112,10 +112,10 @@ export default function AboutSection({onNavigate}: AboutSectionProps) {
                 <span className="text-[#EF791B]">ambição de evoluir.</span>
               </h2>
 
-              {/* Body Copy grounded in Plano Estratégico da LISTA A */}
+              {/* Body Copy grounded in Plano Estratégico da LISTA B */}
               <div className="mt-4 space-y-3.5 text-[15px] sm:text-[16px] font-normal text-[#465775] leading-[1.7] tracking-[-0.01em]">
                 <p>
-                  A Lista A apresenta-se à AEUGS com uma visão clara: não apagar o trabalho já construído, mas dar continuidade ao legado positivo da associação, responder às prioridades reais dos estudantes e levar a instituição mais longe.
+                  A Lista B apresenta-se à AEUGS com uma visão clara: não apagar o trabalho já construído, mas dar continuidade ao legado positivo da associação, responder às prioridades reais dos estudantes e levar a instituição mais longe.
                 </p>
                 <p>
                   Orientada pela linha de acção{' '}

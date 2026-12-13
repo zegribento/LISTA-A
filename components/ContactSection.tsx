@@ -17,29 +17,29 @@ interface ContactSectionProps {
   onNavigate: (section: SectionKey) => void;
 }
 
-const EMAIL_ADDRESS = 'listaa.aeugs@ugs.ed.ao';
+const EMAIL_ADDRESS = 'listab.aeugs@ugs.ed.ao';
 
 const SOCIAL_CHANNELS = [
   {
     id: 'instagram',
     kicker: 'Rede Social',
     title: 'Instagram',
-    handle: '@listaa.aeugs',
+    handle: '@listab.aeugs',
     description:
       'Identidade, propostas, equipa, vídeos e actualizações oficiais da candidatura.',
     ctaLabel: 'Abrir Instagram',
-    href: 'https://www.instagram.com/listaa.aeugs/',
+    href: 'https://www.instagram.com/listab.aeugs/',
     icon: Instagram,
   },
   {
     id: 'tiktok',
     kicker: 'Rede Social',
     title: 'TikTok',
-    handle: '@listaa.aeugs',
+    handle: '@listab.aeugs',
     description:
       'Vídeos verticais, dia-a-dia no campus e resposta directa às dúvidas estudantis.',
     ctaLabel: 'Abrir TikTok',
-    href: 'https://www.tiktok.com/@listaa.aeugs',
+    href: 'https://www.tiktok.com/@listab.aeugs',
     icon: Music2,
   },
 ];
@@ -91,7 +91,7 @@ export default function ContactSection({onNavigate}: ContactSectionProps) {
           </h2>
 
           <p className="mt-3.5 text-[15px] sm:text-[16px] font-normal text-[#465775] leading-[1.68] tracking-[-0.01em]">
-            Segue os canais oficiais da Lista A para acompanhar todas as
+            Segue os canais oficiais da Lista B para acompanhar todas as
             propostas, iniciativas e encontros no campus, ou escreve-nos por
             e-mail.
           </p>
@@ -250,7 +250,7 @@ export default function ContactSection({onNavigate}: ContactSectionProps) {
             </div>
             <p className="mt-1 text-[13.5px] sm:text-[14px] font-normal text-[#465775]">
               Envia os teus dados ou partilha a prioridade do teu curso
-              directamente com a equipa da Lista A · AEUGS.
+              directamente com a equipa da Lista B · AEUGS.
             </p>
           </div>
 

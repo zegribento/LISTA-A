@@ -12,13 +12,14 @@ interface TeamSectionProps {
 
 const TEAM_MEMBERS = [
   {
-    name: 'Djalil Zau',
+    name: 'Jesuíno Paulino',
     role: 'Presidente',
     summary:
-      'Coordenação geral, visão estratégica e representação institucional da Lista A · AEUGS.',
-    photo: '/assets/aistudio/djalil_zau_1ac43ad5.png',
+      'Coordenação geral, visão estratégica e representação institucional da Lista B · AEUGS.',
+    photo:
+      '/assets/aistudio/Retrato_de_est_dio_com_logo_Lista_B_e06efb7f.png',
     imgClass:
-      'object-contain object-bottom scale-[1.15] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.18]',
+      'object-contain object-bottom mix-blend-multiply scale-[0.94] md:scale-[1.08] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[0.97] md:group-hover:scale-[1.11]',
   },
   {
     name: 'Márcia Silva',
@@ -51,11 +52,12 @@ const DEPARTMENT_HEADS = [
   },
   {
     department: 'Departamento para Assuntos Jurídicos',
-    name: 'Daniel de Carvalho',
-    role: 'Secretário',
-    photo: '/assets/aistudio/kiamy_Carvalho_c794f09e.png',
+    name: 'Tchiqué Victória',
+    role: 'Secretária',
+    photo:
+      '/assets/aistudio/Retrato_profissional_com_camiseta_LISTA_A__2___1__c057d347.png',
     imgClass:
-      'object-contain object-bottom scale-[1.16] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.19]',
+      'object-contain object-bottom scale-[1.18] origin-bottom transition-transform duration-300 ease-out group-hover:scale-[1.21]',
   },
   {
     department: 'Departamento para Assuntos Acadêmicos',
@@ -144,7 +146,7 @@ export default function TeamSection({onNavigate}: TeamSectionProps) {
 
             <p className="mt-3.5 text-[15px] sm:text-[16px] font-normal text-[#465775] leading-[1.68] tracking-[-0.01em]">
               Responsabilidades claras, presença em todos os turnos e trabalho
-              em equipa para transformar cada compromisso da Lista A em
+              em equipa para transformar cada compromisso da Lista B em
               resultados concretos na UGS.
             </p>
           </div>
@@ -223,7 +225,7 @@ export default function TeamSection({onNavigate}: TeamSectionProps) {
             </span>
           </div>
           <h3 className="mt-2.5 text-[20px] sm:text-[23px] font-bold text-[#102B60] tracking-[-0.02em]">
-            Coordenação setorial da Lista A
+            Coordenação setorial da Lista B
           </h3>
         </div>
 
