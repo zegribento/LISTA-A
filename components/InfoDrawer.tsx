@@ -200,7 +200,7 @@ export default function InfoDrawer({
                 <div className="space-y-3">
                   {[
                     {
-                      role: 'Jesuíno Paulino · Presidente',
+                      role: 'Jesuíno Paulo · Presidente',
                       dept: 'Coordenação geral, visão estratégica e representação institucional',
                     },
                     {

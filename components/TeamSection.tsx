@@ -12,7 +12,7 @@ interface TeamSectionProps {
 
 const TEAM_MEMBERS = [
   {
-    name: 'Jesuíno Paulino',
+    name: 'Jesuíno Paulo',
     role: 'Presidente',
     summary:
       'Coordenação geral, visão estratégica e representação institucional da Lista B · AEUGS.',
